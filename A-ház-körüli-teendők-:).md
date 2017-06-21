@@ -20,3 +20,16 @@ Welcome to the erdokurt_maintenance wiki!
 - Csak az egyik, zöld kukába pakolni
 - Távozáskor Laci szomszéd kerítése mellé
 - Kukát kedden viszik el, ha hétfőn mész el, már kiteheted
+
+# Mosogatás
+- Ne hagyj szennyes edényt
+- Mosogatógépet hagyd nyitva, akkor is, ha nem használtad
+- Mosogatógép kicsit folyik működés közben, ezt töröld fel
+
+# Takarítás
+- Ne hagyj koszt, söpörj, moss fel!
+- Tűzhelyet töröld le!
+- Ha valami elfogy szólj!
+
+# Személyes higiénia
+- Fürgyé le.
